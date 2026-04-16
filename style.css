@@ -1,0 +1,57 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: hsl(0, 0%, 95%);
+  font-family: Arial, sans-serif;
+  font-size: 15px;
+}
+
+.container {
+  display: flex;
+  gap: 14px;
+}
+
+.card {
+  width: 280px;
+  padding: 35px;
+  border-radius: 12px;
+  color: white;
+}
+
+.card h2 {
+  margin: 20px 0;
+}
+
+.card p {
+  margin-bottom: 25px;
+  line-height: 1.6;
+  color: hsla(0, 0%, 100%, 0.75);
+}
+
+.card button {
+  padding: 10px 20px;
+  border-radius: 20px;
+  border: none;
+  background-color: hsl(0, 0%, 95%);
+  cursor: pointer;
+}
+
+.sedan {
+  background-color: hsl(31, 77%, 52%);
+}
+
+.SUV {
+  background-color: hsl(184, 100%, 22%);
+}
+
+.luxury {
+  background-color: hsl(179, 100%, 13%);
+}
